@@ -1,0 +1,34 @@
+{
+  "title": "Adobe Apps to Raycast Menu Items",
+  "rules": [
+    {
+      "description": "Shift+Space to Raycast Menu Items (Shift+Option+Command+F12) in Adobe Apps",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "spacebar",
+            "modifiers": {
+              "mandatory": ["shift"]
+            }
+          },
+          "to": [
+            {
+              "key_code": "f12",
+              "modifiers": ["shift", "option", "command"]
+            }
+          ],
+          "conditions": [
+            {
+              "type": "frontmost_application_if",
+              "bundle_identifiers": [
+                "com.adobe.AfterEffects",
+                "com.adobe.PremierePro"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
